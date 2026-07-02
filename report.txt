@@ -1,0 +1,13 @@
+
+Employee Report
+Generated: 02 July 2026
+
+----------------------------
+
+Total Employees : 10
+
+Highest Salary  : Himanshu - 323443
+
+Lowest Salary   : Vishal - 3433
+
+Average Salary  : 55452.80

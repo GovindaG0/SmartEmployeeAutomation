@@ -1,0 +1,50 @@
+02-07-2026 23:39:31 | INFO | Loading employee data from employees.csv
+02-07-2026 23:39:31 | INFO | Employees loaded successfully.
+02-07-2026 23:39:59 | INFO | Generating employee report
+02-07-2026 23:39:59 | INFO | Loading employee data from employees.csv
+02-07-2026 23:39:59 | INFO | Loading employee data from employees.csv
+02-07-2026 23:39:59 | INFO | Loading employee data from employees.csv
+02-07-2026 23:39:59 | INFO | Loading employee data from employees.csv
+02-07-2026 23:39:59 | ERROR | unsupported format string passed to NoneType.__format__
+02-07-2026 23:40:09 | INFO | Generating employee report
+02-07-2026 23:40:09 | INFO | Loading employee data from employees.csv
+02-07-2026 23:40:09 | INFO | Loading employee data from employees.csv
+02-07-2026 23:40:09 | INFO | Loading employee data from employees.csv
+02-07-2026 23:40:09 | INFO | Loading employee data from employees.csv
+02-07-2026 23:40:09 | ERROR | unsupported format string passed to NoneType.__format__
+02-07-2026 23:42:28 | INFO | Application closed.
+02-07-2026 23:42:40 | INFO | Generating employee report
+02-07-2026 23:42:40 | INFO | Loading employee data from employees.csv
+02-07-2026 23:42:40 | INFO | Loading employee data from employees.csv
+02-07-2026 23:42:40 | INFO | Loading employee data from employees.csv
+02-07-2026 23:42:40 | INFO | Loading employee data from employees.csv
+02-07-2026 23:42:40 | ERROR | 'charmap' codec can't encode character '\u20b9' in position 131: character maps to <undefined>
+02-07-2026 23:44:16 | INFO | Application closed.
+02-07-2026 23:44:21 | INFO | Generating employee report
+02-07-2026 23:44:21 | INFO | Loading employee data from employees.csv
+02-07-2026 23:44:21 | INFO | Loading employee data from employees.csv
+02-07-2026 23:44:21 | INFO | Loading employee data from employees.csv
+02-07-2026 23:44:21 | INFO | Loading employee data from employees.csv
+02-07-2026 23:44:21 | ERROR | write() argument must be str, not None
+02-07-2026 23:46:25 | INFO | Application closed.
+02-07-2026 23:46:42 | INFO | Loading employee data from employees.csv
+02-07-2026 23:46:42 | INFO | Employees loaded successfully.
+02-07-2026 23:46:45 | INFO | Generating employee report
+02-07-2026 23:46:45 | INFO | Loading employee data from employees.csv
+02-07-2026 23:46:45 | INFO | Loading employee data from employees.csv
+02-07-2026 23:46:45 | INFO | Loading employee data from employees.csv
+02-07-2026 23:46:45 | INFO | Loading employee data from employees.csv
+02-07-2026 23:46:45 | ERROR | 'charmap' codec can't encode character '\u20b9' in position 131: character maps to <undefined>
+02-07-2026 23:47:18 | INFO | Application closed.
+02-07-2026 23:47:22 | INFO | Loading employee data from employees.csv
+02-07-2026 23:47:22 | INFO | Employees loaded successfully.
+02-07-2026 23:47:23 | INFO | Generating employee report
+02-07-2026 23:47:23 | INFO | Loading employee data from employees.csv
+02-07-2026 23:47:23 | INFO | Loading employee data from employees.csv
+02-07-2026 23:47:23 | INFO | Loading employee data from employees.csv
+02-07-2026 23:47:23 | INFO | Loading employee data from employees.csv
+02-07-2026 23:47:23 | INFO | Report generated successfully.
+02-07-2026 23:48:10 | ERROR | [Errno 2] No such file or directory: 'employee.csv'
+02-07-2026 23:48:31 | INFO | Application closed.
+02-07-2026 23:48:43 | INFO | Email sent successfully.
+02-07-2026 23:49:50 | INFO | Application closed.
